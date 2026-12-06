@@ -212,18 +212,13 @@ export function AboutSection() {
 
         <Reveal className="max-w-xl">
           <p className="text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Hi — I&apos;m Pawan, a software engineer based in New York. I
-            studied Computer Science and Economics at Stony Brook University,
-            and I&apos;ve spent the years since building software people lean on
-            every day: retail point-of-sale platforms, geospatial analysis
-            tools, internal AI assistants.
+            I&apos;m Pawan, a software engineer in New York. I studied Computer
+            Science and Economics at Stony Brook, then worked on point-of-sale
+            software, geospatial tools, and internal AI assistants.
           </p>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Outside of work I&apos;m usually hunting down a new restaurant
-            somewhere in New York (I&apos;ve tried like a million). When
-            I&apos;m not eating my way through the city, I&apos;m biking,
-            hiking, catching up on the latest movies, or adding to an
-            ever-growing keyboard collection.
+            I like trying new restaurants around the city. I also bike, hike,
+            watch movies, and collect mechanical keyboards.
           </p>
 
           {/* justify-center so a narrower trailing row of stickers sits
